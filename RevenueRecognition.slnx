@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RevenueRecognition.Api/RevenueRecognition.Api.csproj" />
+  <Project Path="RevenueRecognition.Core/RevenueRecognition.Core.csproj" />
+  <Project Path="RevenueRecognition.Tests/RevenueRecognition.Tests.csproj" />
+</Solution>
